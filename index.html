@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Classic Labs — Practical Software &amp; Offline AI Tools</title>
+  <meta name="description" content="Official home of Classic Labs. Download Classic Vector Studio v10.2 — offline AI print production software built for Indian print shops." />
+  <link rel="icon" type="image/svg+xml" href="assets/company-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+<body>
+
+  <!-- CLEAN EDITORIAL HEADER -->
+  <header class="topbar">
+    <div class="wrap topbar-row">
+      <a class="brand" href="#">
+        <img src="assets/company-logo.svg" alt="Classic Labs" />
+        <span class="brand-text">Classic Labs</span>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="#software">Software</a>
+        <a href="#workflow">How It Works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#download">Download</a>
+      </nav>
+
+      <div class="nav-right">
+        <a href="https://wa.me/919837345319" target="_blank" rel="noopener" class="btn btn-sm hide-sm">Support</a>
+        <a href="#download" class="btn btn-ink btn-sm">Download</a>
+        <button id="btn-menu" class="menu-btn" type="button" aria-label="Menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav" class="mobile-nav">
+      <a href="#software">Our Software</a>
+      <a href="#workflow">How It Works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#download">Download Windows Setup</a>
+      <a href="https://wa.me/919837345319" target="_blank" rel="noopener">WhatsApp Support (+91 98373 45319)</a>
+    </div>
+  </header>
+
+  <!-- HERO WITH REAL INTERACTIVE BEFORE/AFTER SHOWCASE -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="kicker-pill">
+          <span class="kicker-dot"></span>
+          <span id="hero-announce">Classic Vector Studio v10.2 for Windows is now available</span>
+        </div>
+        <h1>Software built with <em>real craft</em> for Indian print &amp; creative studios.</h1>
+        <p class="hero-copy">
+          At Classic Labs, we build fast, offline-first desktop software that solves everyday production headaches — starting with turning low-resolution client photos into sharp 10&times;20 ft CMYK print files.
+        </p>
+        <div class="hero-cta-row">
+          <a id="hero-dl-btn" href="#download" class="btn btn-copper btn-lg">&#8681; Download Classic Vector Studio</a>
+          <a href="#pricing" class="btn btn-lg">See Plans</a>
+        </div>
+        <div class="hero-footnote">
+          <span>Windows 10 / 11 (64-bit)</span>
+          <span>&bull;</span>
+          <span>3 Free Exports Daily</span>
+          <span>&bull;</span>
+          <span>100% Offline AI</span>
+        </div>
+      </div>
+
+      <!-- DRAGGABLE BEFORE / AFTER PRINT CLARITY DEMO -->
+      <div class="stage-frame">
+        <div id="hero-compare" class="compare-box" title="Drag left or right to compare">
+          <span class="stage-tag left">LOW-RES SOURCE</span>
+          <span class="stage-tag right">PRINT-READY HD</span>
+          <img src="assets/demo_lowres.jpg" alt="Low resolution source" />
+          <div class="compare-after">
+            <img src="assets/demo_hd.jpg" alt="Enhanced HD print output" />
+          </div>
+          <div class="compare-divider">
+            <div class="compare-knob">&harr;</div>
+          </div>
+        </div>
+        <div class="stage-caption">
+          <span><strong>Drag slider</strong> to preview clarity &amp; edge restoration</span>
+          <span>GCR CMYK &bull; Exact Physical Feet</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UNIVERSAL SOFTWARE DIRECTORY (DYNAMICALLY POWERED BY js/products.js) -->
+  <section id="software" class="section tinted">
+    <div class="wrap">
+      <div class="sec-header">
+        <span class="sec-label">Software Releases</span>
+        <h2>Built at Classic Labs</h2>
+        <p>Every tool we publish is packaged cleanly with zero hidden cloud bills. Future releases from our studio appear right here automatically.</p>
+      </div>
+
+      <div id="software-catalog" class="catalog-list"></div>
+    </div>
+  </section>
+
+  <!-- PRACTICAL PRINT-SHOP WORKFLOW HIGHLIGHTS -->
+  <section id="workflow" class="section">
+    <div class="wrap">
+      <div class="sec-header">
+        <span class="sec-label">Why Print Shops Switch</span>
+        <h2>Made for real deadlines, not lab demos.</h2>
+        <p>When a customer walks in with a WhatsApp photo for a 14-foot wall mural, you need clean output in minutes — not a two-hour Photoshop repair job.</p>
+      </div>
+
+      <div class="workflow-grid">
+        <div class="wf-card">
+          <h3>Real-ESRGAN &amp; GFPGAN packed inside</h3>
+          <p>Both neural engines ship inside the Windows installer. Zari, fabric, text edges, and human faces restore cleanly offline on your own PC while keeping faces 100% authentic.</p>
+        </div>
+        <div class="wf-card">
+          <h3>One-click Roll Panel Slicer</h3>
+          <p>Pick your machine's 3 ft, 4 ft, 5 ft, or 10 ft roll width. Large murals split into numbered high-DPI panels with 0.5-inch pasting overlap, corner crop marks, and bold margin labels.</p>
+        </div>
+        <div class="wf-card">
+          <h3>Press-safe GCR CMYK &amp; exact feet</h3>
+          <p>Exports clean Black (K) ink capped at 280% total area coverage so dark areas never smudge or pool ink, with exact physical feet dimensions ready for CorelDRAW and RIP.</p>
+        </div>
+        <div class="wf-card">
+          <h3>Auto Pro speed, Manual precision</h3>
+          <p>Auto Pro locks upright orientation, head-safe framing, pure-white YCbCr contrast, and hardware limits automatically. Switch to Manual whenever you want custom tweaks.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIMPLE PRICING -->
+  <section id="pricing" class="section tinted">
+    <div class="wrap">
+      <div class="sec-header center">
+        <span class="sec-label">Transparent Pricing</span>
+        <h2>Try free every day. Upgrade when busy.</h2>
+        <p>No per-image credits and no surprise server bills. Every Pro plan runs unlimited local exports on your workstation.</p>
+      </div>
+
+      <div class="pricing-row">
+        <div class="plan-box">
+          <div class="plan-head">
+            <h3>Free Starter</h3>
+            <span class="plan-tag">TRY LIVE</span>
+          </div>
+          <div><span class="p-amt">&#8377;0</span> <span class="p-per">/ forever</span></div>
+          <ul class="plan-feats">
+            <li>3 full print exports every day</li>
+            <li>Auto Pro &amp; Manual modes included</li>
+            <li>True GCR CMYK &amp; Exact Feet PDF</li>
+            <li>Offline AI &amp; Roll Panel Slicer</li>
+          </ul>
+          <a href="#download" class="btn btn-full" style="margin-top:auto;">Download Free</a>
+        </div>
+
+        <div class="plan-box">
+          <div class="plan-head">
+            <h3>Monthly Pro</h3>
+            <span class="plan-tag">30 DAYS</span>
+          </div>
+          <div><span class="p-amt">&#8377;199</span> <span class="p-per">/ month</span></div>
+          <ul class="plan-feats">
+            <li><strong>Unlimited</strong> Vector &amp; AI HD exports</li>
+            <li>10&times;20 ft Roll Panel Slicer + Marks</li>
+            <li>Offline Real-ESRGAN + GFPGAN AI</li>
+            <li>Batch Queue &amp; 1-PC Commercial Key</li>
+          </ul>
+          <a id="buy-monthly-btn" href="#" target="_blank" rel="noopener" class="btn btn-ink btn-full" style="margin-top:auto;">Get Monthly &mdash; &#8377;199</a>
+        </div>
+
+        <div class="plan-box highlight">
+          <div class="plan-head">
+            <h3>Yearly Pro</h3>
+            <span class="plan-tag">SAVE &#8377;589</span>
+          </div>
+          <div><span class="p-amt">&#8377;1,799</span> <span class="p-per">/ year (&#8377;150/mo)</span></div>
+          <ul class="plan-feats">
+            <li><strong>Everything in Monthly</strong> for 365 days</li>
+            <li>Direct CorelDRAW <strong>.CDR</strong> Bridge</li>
+            <li>All v10.x updates included free</li>
+            <li>Priority WhatsApp support</li>
+          </ul>
+          <a id="buy-yearly-btn" href="#" target="_blank" rel="noopener" class="btn btn-copper btn-full" style="margin-top:auto;">Unlock Yearly &mdash; &#8377;1,799</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD BAND -->
+  <section id="download" class="section">
+    <div class="wrap">
+      <div class="dl-band">
+        <div>
+          <span class="sec-label" style="color:#e89274;">Direct Windows Installer</span>
+          <h2>Ready in sixty seconds.</h2>
+          <p>Download the single 64-bit setup executable. Real-ESRGAN and GFPGAN weights are already inside — nothing else to fetch after installation.</p>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px;">
+            <a id="band-dl-btn" href="#" class="btn btn-copper btn-lg">&#8681; Download Setup_Win64.exe</a>
+            <a href="https://wa.me/919837345319" target="_blank" rel="noopener" class="btn btn-lg" style="background:rgba(255,255,255,0.08);border-color:rgba(255,255,255,0.20);color:#faf8f4;">WhatsApp Support</a>
+          </div>
+        </div>
+
+        <div class="install-notes">
+          <div class="note-row"><strong>1. Download:</strong> Save <code>ClassicVectorStudio_Setup_Win64.exe</code> on any Windows 10 or 11 (64-bit) PC.</div>
+          <div class="note-row"><strong>2. Install:</strong> Double-click Setup (choose <em>More info &rarr; Run anyway</em> if Windows SmartScreen asks for a new publisher).</div>
+          <div class="note-row"><strong>3. Print:</strong> Start with 3 free commercial jobs daily and activate a Monthly or Yearly key right inside the app.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER (ZERO ADMIN LINKS) -->
+  <footer class="footer">
+    <div class="wrap footer-row">
+      <div style="display:flex;align-items:center;gap:10px;">
+        <img src="assets/company-logo.svg" alt="Classic Labs" style="width:24px;height:24px;border-radius:6px;" />
+        <span>&copy; 2026 <strong style="color:var(--ink);">Classic Labs</strong> &mdash; Uttar Pradesh, India.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#software">Software</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#download">Download</a>
+        <a href="https://wa.me/919837345319" target="_blank" rel="noopener">WhatsApp: +91 98373 45319</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
