@@ -45,7 +45,7 @@ document.addEventListener("DOMContentLoaded", () => {
       el.href = "#download";
       el.addEventListener("click", (e) => {
         e.preventDefault();
-        alert("Setup Note: Configure your GitHub username in js/products.js before downloading.");
+        window.location.href = "https://github.com/Faizdeobandi/Faizdeobandi.github.io/releases/download/cvs-v10.2/ClassicVectorStudio_Setup_Win64.exe";
       });
     } else {
       el.href = dlUrl;

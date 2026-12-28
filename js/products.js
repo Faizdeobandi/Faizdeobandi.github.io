@@ -5,8 +5,8 @@
 window.CLASSIC_CONFIG = {
   companyName: "Classic Labs",
   tagline: "Independent software crafted for real-world print & digital work.",
-  githubUser: "Faizdeobandi",
-  releaseRepo: "Faizdeobandi.github.io",
+  githubUser: \"Faizdeobandi\",
+  releaseRepo: \"Faizdeobandi.github.io\",
   whatsappNumber: "919837345319",
   whatsappDisplay: "+91 98373 45319",
   email: "support@classicprints.com",
@@ -32,7 +32,7 @@ window.CLASSIC_PRODUCTS = [
     featured: true,
     downloadTag: "cvs-v10.2",
     downloadFile: "ClassicVectorStudio_Setup_Win64.exe",
-    customUrl: "",
+    customUrl: "https://github.com/Faizdeobandi/Faizdeobandi.github.io/releases/download/cvs-v10.2/ClassicVectorStudio_Setup_Win64.exe",
     ctaText: "Download for Windows",
     highlights: [
       "Real-ESRGAN NCNN + GFPGAN v1.4 ONNX pre-bundled inside one installer (zero extra downloads)",
