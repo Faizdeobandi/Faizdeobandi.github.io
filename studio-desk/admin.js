@@ -337,7 +337,7 @@ window.classicReleaseUrl = function (product) {
 };
 
 window.classicWaUrl = function (msg) {
-  const num = (window.CLASSIC_CONFIG.whatsappNumber || "919837345319").replace(/\\D/g, "");
+  const num = (window.CLASSIC_CONFIG.whatsappNumber || "917505791697").replace(/\\D/g, "");
   return \`https://wa.me/\${num}?text=\${encodeURIComponent(msg)}\`;
 };
 `;

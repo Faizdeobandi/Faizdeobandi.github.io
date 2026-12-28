@@ -7,8 +7,8 @@ window.CLASSIC_CONFIG = {
   tagline: "Independent software crafted for real-world print & digital work.",
   githubUser: \"Faizdeobandi\",
   releaseRepo: \"Faizdeobandi.github.io\",
-  whatsappNumber: "919837345319",
-  whatsappDisplay: "+91 98373 45319",
+  whatsappNumber: "917505791697",
+  whatsappDisplay: "+91 75057 91697",
   email: "support@classicprints.com",
   location: "Deoband, Uttar Pradesh, India",
   announcementText: "Classic Vector Studio v10.2 for Windows is now available",
@@ -56,6 +56,6 @@ window.classicReleaseUrl = function (product) {
 };
 
 window.classicWaUrl = function (msg) {
-  const num = (window.CLASSIC_CONFIG.whatsappNumber || "919837345319").replace(/\D/g, "");
+  const num = (window.CLASSIC_CONFIG.whatsappNumber || "917505791697").replace(/\D/g, "");
   return `https://wa.me/${num}?text=${encodeURIComponent(msg)}`;
 };
